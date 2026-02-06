@@ -26,4 +26,17 @@ const yenToUsd = (yen) => {
     return yen * exchangeRate;
 };
 
-export { generateConfirmationCode, kmToMiles, yenToUsd };
+/**
+ * Converts Month Numbers to Text.
+ * @param {number} monthNum - The number of the month.
+ * @returns {string} monthText - The text equivalent for the month. 
+ */
+const monthNumToText = (monthNum) => {
+    const months = [
+        "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+        "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
+    ];
+    return months[monthNum - 1];
+};
+
+export { generateConfirmationCode, kmToMiles, yenToUsd, monthNumToText };
