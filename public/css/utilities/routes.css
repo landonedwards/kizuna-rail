@@ -302,3 +302,17 @@
         }
     }
 }
+
+#filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    width: 100%;
+}
+
+#region-filter-container {
+    justify-self: left;
+}
+
+#season-filter-container {
+    justify-self: right;
+}
